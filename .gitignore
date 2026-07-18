@@ -1,0 +1,18 @@
+# Python Cache
+__pycache__/
+*.pyc
+
+# Virtual Environments
+.venv/
+venv/
+
+# Serialized Model Binaries
+models/*.pkl
+
+# Large Datasets
+data/*.csv
+
+# Local Settings / Caches
+.idea/
+.DS_Store
+*.log
